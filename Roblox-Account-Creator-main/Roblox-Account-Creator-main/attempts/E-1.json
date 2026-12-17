@@ -1,0 +1,76 @@
+{
+  "dal": "E",
+  "n": 1,
+  "variant": "E1_wininet_signup",
+  "ua": "Roblox/WinInet",
+  "impersonate": "chrome146",
+  "url": "https://auth.roblox.com/v2/signup?urlLocale=en_us",
+  "steps": {
+    "validate": {
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 16 Dec 2026 15:40:55 GMT",
+        "server": "public-gateway",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://www.roblox.com",
+        "access-control-expose-headers": "X-CSRF-TOKEN",
+        "cache-control": "no-cache",
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding",
+        "x-csrf-token": "RjdsuXN7VaB1",
+        "strict-transport-security": "max-age=31536000, max-age=3600",
+        "x-frame-options": "SAMEORIGIN",
+        "roblox-machine-id": "18111626-1a27-5743-01f3-57ab32c3f886",
+        "x-envoy-upstream-service-time": "1",
+        "x-envoy-attempt-count": "1",
+        "x-terms-message": "Terms apply https://rblx.co/TOU.",
+        "x-ratelimit-limit": "99, 99;w=1",
+        "x-ratelimit-remaining": "98",
+        "x-ratelimit-reset": "1",
+        "x-ingress-proxy": "true",
+        "x-roblox-edge": "c254",
+        "report-to": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}",
+        "nel": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+      },
+      "px_headers": {},
+      "body": "{\"code\":0,\"message\":\"Token Validation Failed\"}"
+    },
+    "signup_post": {
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 16 Dec 2026 15:40:56 GMT",
+        "server": "public-gateway",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://www.roblox.com",
+        "access-control-expose-headers": "rblx-challenge-id,rblx-challenge-metadata,rblx-challenge-type",
+        "cache-control": "no-cache",
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding",
+        "rblx-challenge-id": "us-central-5afea337-0810-42ba-a9d9-515aa1280d59",
+        "rblx-challenge-type": "captchav2",
+        "rblx-challenge-metadata": "eyJjaGFsbGVuZ2VJZCI6InVzLWNlbnRyYWwtNWFmZWEzMzctMDgxMC00MmJhLWE5ZDktNTE1YWExMjgwZDU5IiwgInJlZGVtcHRpb25Ub2tlbiI6IiIsICJzaGFyZWRQYXJhbWV0ZXJzIjp7InNob3VsZEFuYWx5emUiOmZhbHNlLCAiZ2VuZXJpY0NoYWxsZW5nZUlkIjoidXMtY2VudHJhbC01YWZlYTMzNy0wODEwLTQyYmEtYTlkOS01MTVhYTEyODBkNTkiLCAidXNlQ29udGludWVNb2RlIjpmYWxzZSwgInJlbmRlck5hdGl2ZUNoYWxsZW5nZSI6ZmFsc2UsICJkZWxheVBhcmFtZXRlcnMiOm51bGwsICJlbGlnaWJsZU1ldGhvZHMiOltdfSwgIm1vZGUiOiJDQVBUQ0hBX01PREVfSU5WQUxJRCIsICJhY3Rpb25UeXBlIjoiQUNUSU9OX1RZUEVfV0VCX1NJR05VUCJ9",
+        "strict-transport-security": "max-age=31536000, max-age=3600",
+        "x-frame-options": "SAMEORIGIN",
+        "roblox-machine-id": "64d1811f-006a-f950-6f7a-89d024ffdc8c",
+        "x-envoy-upstream-service-time": "31",
+        "x-envoy-attempt-count": "1",
+        "x-terms-message": "Terms apply https://rblx.co/TOU.",
+        "x-ratelimit-limit": "50, 50;w=3600",
+        "x-ratelimit-remaining": "49",
+        "x-ratelimit-reset": "1144",
+        "x-ingress-proxy": "true",
+        "x-roblox-edge": "c254",
+        "report-to": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}",
+        "nel": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+      },
+      "px_headers": {
+        "rblx-challenge-id": "us-central-5afea337-0810-42ba-a9d9-515aa1280d59",
+        "rblx-challenge-type": "captchav2",
+        "rblx-challenge-metadata": "eyJjaGFsbGVuZ2VJZCI6InVzLWNlbnRyYWwtNWFmZWEzMzctMDgxMC00MmJhLWE5ZDktNTE1YWExMjgwZDU5IiwgInJlZGVtcHRpb25Ub2tlbiI6IiIsICJzaGFyZWRQYXJhbWV0ZXJzIjp7InNob3VsZEFuYWx5emUiOmZhbHNlLCAiZ2VuZXJpY0NoYWxsZW5nZUlkIjoidXMtY2VudHJhbC01YWZlYTMzNy0wODEwLTQyYmEtYTlkOS01MTVhYTEyODBkNTkiLCAidXNlQ29udGludWVNb2RlIjpmYWxzZSwgInJlbmRlck5hdGl2ZUNoYWxsZW5nZSI6ZmFsc2UsICJkZWxheVBhcmFtZXRlcnMiOm51bGwsICJlbGlnaWJsZU1ldGhvZHMiOltdfSwgIm1vZGUiOiJDQVBUQ0hBX01PREVfSU5WQUxJRCIsICJhY3Rpb25UeXBlIjoiQUNUSU9OX1RZUEVfV0VCX1NJR05VUCJ9"
+      },
+      "body": "{\"errors\":[{\"code\":0,\"message\":\"Challenge is required to authorize the request\"}]}"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "dal": "B",
+  "n": 1,
+  "steps": {
+    "browser_cookies": {
+      "rbx-ip2": "1",
+      "RBXEventTrackerV2": "CreateDate=12/16/2026 09:42:18&rbxuid=&browserid=1797435738554001",
+      "GuestData": "UserID=-1356674010",
+      "RBXPaymentsFlowContext": "2760bb90-3867-4563-b213-d25febb8a04b,",
+      "RBXcb": "RBXViralAcquisition%3Dtrue%26RBXSource%3Dtrue%26GoogleAnalytics%3Dtrue...",
+      "_pxvid": "4c7e0b7c-f967-11f1-8310-abf3f0939ea4",
+      "_px3": "6906029c5fd44a52fb407db9780ef947b36020e8d18068dea8817ad8cef432ca:7PnUM...",
+      "pxcts": "2lVBo8MmXmu8jE4-3Kwb0T6N1kWpSKc3uP1j2WUYvr4=:bp7l02SPupdKQT6JJTZjiT36y...",
+      "RBXSource": "rbx_acquisition_time=12/16/2026 15:42:28&rbx_acquisition_referrer=http..."
+    },
+    "curl_signup": {
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 16 Dec 2026 15:42:34 GMT",
+        "server": "public-gateway",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://www.roblox.com",
+        "access-control-expose-headers": "rblx-challenge-id,rblx-challenge-metadata,rblx-challenge-type",
+        "cache-control": "no-cache",
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding",
+        "rblx-challenge-id": "us-central-e7ac3049-5aa5-430c-b36b-0667f00bce08",
+        "rblx-challenge-type": "captchav2",
+        "rblx-challenge-metadata": "eyJjaGFsbGVuZ2VJZCI6InVzLWNlbnRyYWwtZTdhYzMwNDktNWFhNS00MzBjLWIzNmItMDY2N2YwMGJjZTA4IiwgInJlZGVtcHRpb25Ub2tlbiI6IiIsICJzaGFyZWRQYXJhbWV0ZXJzIjp7InNob3VsZEFuYWx5emUiOmZhbHNlLCAiZ2VuZXJpY0NoYWxsZW5nZUlkIjoidXMtY2VudHJhbC1lN2FjMzA0OS01YWE1LTQzMGMtYjM2Yi0wNjY3ZjAwYmNlMDgiLCAidXNlQ29udGludWVNb2RlIjpmYWxzZSwgInJlbmRlck5hdGl2ZUNoYWxsZW5nZSI6ZmFsc2UsICJkZWxheVBhcmFtZXRlcnMiOm51bGwsICJlbGlnaWJsZU1ldGhvZHMiOltdfSwgIm1vZGUiOiJDQVBUQ0hBX01PREVfSU5WQUxJRCIsICJhY3Rpb25UeXBlIjoiQUNUSU9OX1RZUEVfV0VCX1NJR05VUCJ9",
+        "strict-transport-security": "max-age=31536000, max-age=3600",
+        "x-frame-options": "SAMEORIGIN",
+        "roblox-machine-id": "1db41f9d-29c6-8fc1-0df2-096122b05cb7",
+        "x-envoy-upstream-service-time": "41",
+        "x-envoy-attempt-count": "1",
+        "x-terms-message": "Terms apply https://rblx.co/TOU.",
+        "x-ratelimit-limit": "50, 50;w=3600",
+        "x-ratelimit-remaining": "49",
+        "x-ratelimit-reset": "1046",
+        "x-ingress-proxy": "true",
+        "x-roblox-edge": "c254",
+        "report-to": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}",
+        "nel": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+      },
+      "px_headers": {
+        "rblx-challenge-id": "us-central-e7ac3049-5aa5-430c-b36b-0667f00bce08",
+        "rblx-challenge-type": "captchav2",
+        "rblx-challenge-metadata": "eyJjaGFsbGVuZ2VJZCI6InVzLWNlbnRyYWwtZTdhYzMwNDktNWFhNS00MzBjLWIzNmItMDY2N2YwMGJjZTA4IiwgInJlZGVtcHRpb25Ub2tlbiI6IiIsICJzaGFyZWRQYXJhbWV0ZXJzIjp7InNob3VsZEFuYWx5emUiOmZhbHNlLCAiZ2VuZXJpY0NoYWxsZW5nZUlkIjoidXMtY2VudHJhbC1lN2FjMzA0OS01YWE1LTQzMGMtYjM2Yi0wNjY3ZjAwYmNlMDgiLCAidXNlQ29udGludWVNb2RlIjpmYWxzZSwgInJlbmRlck5hdGl2ZUNoYWxsZW5nZSI6ZmFsc2UsICJkZWxheVBhcmFtZXRlcnMiOm51bGwsICJlbGlnaWJsZU1ldGhvZHMiOltdfSwgIm1vZGUiOiJDQVBUQ0hBX01PREVfSU5WQUxJRCIsICJhY3Rpb25UeXBlIjoiQUNUSU9OX1RZUEVfV0VCX1NJR05VUCJ9"
+      },
+      "body": "{\"errors\":[{\"code\":0,\"message\":\"Challenge is required to authorize the request\"}]}"
+    },
+    "challenge_id": "us-central-e7ac3049-5aa5-430c-b36b-0667f00bce08",
+    "curl_block": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 16 Dec 2026 15:42:35 GMT",
+        "content-length": "59",
+        "x-envoy-upstream-service-time": "3",
+        "server": "public-gateway",
+        "x-envoy-attempt-count": "1",
+        "x-terms-message": "Terms apply https://rblx.co/TOU.",
+        "strict-transport-security": "max-age=3600",
+        "x-ratelimit-limit": "500, 500;w=60",
+        "x-ratelimit-remaining": "499",
+        "x-ratelimit-reset": "25",
+        "access-control-allow-origin": "https://www.roblox.com",
+        "access-control-allow-credentials": "true",
+        "vary": "Origin",
+        "x-ingress-proxy": "true",
+        "x-roblox-edge": "c254",
+        "report-to": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}",
+        "nel": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+      },
+      "px_headers": {},
+      "body": "{\"redemption_token\":\"61bdf963-bba9-4068-b6c8-12a03984835c\"}"
+    },
+    "solver": [
+      {
+        "try": 1,
+        "elapsed_s": 3.51,
+        "status": 200,
+        "response": {
+          "errorId": 12,
+          "errorMessage": "Failed to solve captcha"
+        },
+        "request_data": {
+          "site_key": "",
+          "uuid": ""
+        },
+        "proxy": "d9129e18e76529be73c9__cr.us:9ee55c8c204f72bb@gw.dataimpulse.com:13363"
+      },
+      {
+        "try": 2,
+        "elapsed_s": 8.45,
+        "status": 200,
+        "response": {
+          "errorId": 12,
+          "errorMessage": "Failed to solve captcha"
+        },
+        "request_data": {
+          "site_key": "",
+          "uuid": ""
+        },
+        "proxy": "d9129e18e76529be73c9__cr.us:9ee55c8c204f72bb@gw.dataimpulse.com:13363"
+      },
+      {
+        "try": 3,
+        "elapsed_s": 0.84,
+        "status": 200,
+        "response": {
+          "errorId": 12,
+          "errorMessage": "Failed to solve captcha"
+        },
+        "request_data": {
+          "site_key": "",
+          "uuid": ""
+        },
+        "proxy": "d9129e18e76529be73c9__cr.us:9ee55c8c204f72bb@gw.dataimpulse.com:13363"
+      }
+    ]
+  }
+}

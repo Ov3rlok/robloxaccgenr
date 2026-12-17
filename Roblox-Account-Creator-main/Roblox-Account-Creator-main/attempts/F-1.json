@@ -1,0 +1,6 @@
+{
+  "dal": "F",
+  "n": 1,
+  "status": "not_attempted",
+  "reason": "PerimeterX _px3 is encrypted/HMACed with server-side per-app cookie_key (PBKDF2-HMAC-SHA256 -> AES-256-CBC + HMAC); client JS never possesses cookie_key and CryptoJS hook would not yield it. Forge is not technically possible via page-side hooks without key leakage."
+}

@@ -1,0 +1,36 @@
+{
+  "dal": "B-waiver",
+  "n": 17,
+  "steps": {
+    "browser_cookies": {
+      "rbx-ip2": "1",
+      "RBXEventTrackerV2": "CreateDate=12/16/2026 09:51:56&rbxuid=&browserid=1797436316045001",
+      "GuestData": "UserID=-151906853",
+      "RBXPaymentsFlowContext": "bb190dfa-7c34-44de-bff8-093032bbf7ce,",
+      "RBXcb": "RBXViralAcquisition%3Dtrue%26RBXSource%3Dtrue%26GoogleAnalytics%3Dtrue...",
+      "_pxvid": "a139fc56-f968-11f1-9b3e-86a90ef0bb2c",
+      "RBXSource": "rbx_acquisition_time=12/16/2026 15:52:00&rbx_acquisition_referrer=http...",
+      "_px3": "941b37fe7a0ae3e961db71dbf88571ced3a653cf6fa344ef680f9d823df06709:p45Hb...",
+      "pxcts": "B591gpRxtxWDCmyDzpieNOER2OP-6vagFOdX5qac7OY=:0qMI-XQbW85cKKdrm-tiG1MaW..."
+    },
+    "browser_events": [
+      {
+        "url": "https://client.px-cloud.net/PXbf8PROpW/main.min.js",
+        "status": 200
+      },
+      {
+        "url": "https://ift.px-cloud.net/ns?c=a1d14ec0-f968-11f1-b7de-2d05e7fc7e55",
+        "status": 200
+      },
+      {
+        "url": "https://collector-pxbf8propw.px-cloud.net/b/s",
+        "status": 200
+      },
+      {
+        "url": "https://collector-pxbf8propw.px-cloud.net/b/s",
+        "status": 200
+      }
+    ]
+  },
+  "error": "ConnectionError: Failed to perform, curl: (7) CONNECT tunnel failed, response 502. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+}

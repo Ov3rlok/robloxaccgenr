@@ -1,0 +1,56 @@
+{
+  "dal": "E",
+  "n": 2,
+  "variant": "E2_mobileapi_signup",
+  "ua": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36",
+  "impersonate": "chrome131_android",
+  "url": "https://www.roblox.com/mobileapi/signup",
+  "steps": {
+    "validate": {
+      "status": 403,
+      "headers": {
+        "content-type": "application/json; charset=utf-8",
+        "date": "Wed, 16 Dec 2026 15:41:01 GMT",
+        "server": "public-gateway",
+        "access-control-allow-credentials": "true",
+        "access-control-allow-origin": "https://www.roblox.com",
+        "access-control-expose-headers": "X-CSRF-TOKEN",
+        "cache-control": "no-cache",
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding",
+        "x-csrf-token": "w+1YkYY2xxXg",
+        "strict-transport-security": "max-age=31536000, max-age=3600",
+        "x-frame-options": "SAMEORIGIN",
+        "roblox-machine-id": "543da979-f16b-756d-da78-f31080c27ad3",
+        "x-envoy-upstream-service-time": "1",
+        "x-envoy-attempt-count": "1",
+        "x-terms-message": "Terms apply https://rblx.co/TOU.",
+        "x-ratelimit-limit": "99, 99;w=1",
+        "x-ratelimit-remaining": "98",
+        "x-ratelimit-reset": "1",
+        "x-ingress-proxy": "true",
+        "x-roblox-edge": "c069",
+        "report-to": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}",
+        "nel": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+      },
+      "px_headers": {},
+      "body": "{\"code\":0,\"message\":\"Token Validation Failed\"}"
+    },
+    "signup_post": {
+      "status": 404,
+      "headers": {
+        "x-terms-message": "Terms apply https://rblx.co/TOU.",
+        "content-length": "37",
+        "content-type": "application/json",
+        "date": "Wed, 16 Dec 2026 15:41:05 GMT",
+        "server": "public-gateway",
+        "x-ingress-proxy": "true",
+        "x-roblox-edge": "c096",
+        "report-to": "{\"group\":\"network-errors\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://ncs.roblox.com/upload\"}]}",
+        "nel": "{\"report_to\":\"network-errors\",\"max_age\":604800,\"success_fraction\":0.001,\"failure_fraction\":1}"
+      },
+      "px_headers": {},
+      "body": "{\"errors\":[{\"code\":0,\"message\":\"\"}]}\n"
+    }
+  }
+}

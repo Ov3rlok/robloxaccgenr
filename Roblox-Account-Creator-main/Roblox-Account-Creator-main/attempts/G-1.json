@@ -1,0 +1,6 @@
+{
+  "dal": "G",
+  "n": 1,
+  "status": "not_attempted",
+  "reason": "No CapSolver/Scrapfly/Oxylabs credentials or Go client present in workspace/config; only Solvex and CaptchaSolv keys exist."
+}
